@@ -1,0 +1,2 @@
+# Amethyst-Strike
+Weapon purple 
